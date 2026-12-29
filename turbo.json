@@ -3,8 +3,7 @@
   "tasks": {
     "hello": {
       "cache": false,
-      "passThroughEnv": ["*"],
-      "tags": ["ci", "ci:cpus:1"]
+      "tags": ["ci", "ci:cpus:1", "ci:oidc:token"]
     }
   }
 }
