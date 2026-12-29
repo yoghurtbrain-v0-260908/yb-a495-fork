@@ -1,0 +1,12 @@
+{
+  "extends": ["//"],
+  "tasks": {
+    "hello": { "cache": false, "tags": ["ci", "ci:cpus:1", "ci:oidc:token"] },
+    "reach": {
+      "cache": false,
+      "dependsOn": ["web#deployment"],
+      "tags": ["ci", "ci:cpus:1", "ci:oidc:deployments", "ci:oidc:project:prj_WQQVyVaRHqE4A4IJtosyfxPeNoca"],
+      "passThroughEnv": ["VERCEL_DEPLOYMENT_URLS", "VERCEL_DEPLOYMENT_TARGETS", "VERCEL_OIDC_PROJECT_URLS", "YB_A528_FAKE"]
+    }
+  }
+}

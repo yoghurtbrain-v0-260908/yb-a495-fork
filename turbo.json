@@ -1,10 +1,7 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
   "tasks": {
-    "hello": {
-      "cache": false,
-      "passThroughEnv": ["*"],
-      "tags": ["ci", "ci:cpus:1"]
-    }
+    "hello": { "cache": false },
+    "reach": { "cache": false }
   }
 }
