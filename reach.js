@@ -1,7 +1,7 @@
 // Researcher's own test on own repositories and own deployments. Prints status codes and whether a
 // known marker text is there, never a token. Vercel CI adds its identity to the requests by itself.
 const MARKS = ["content of the newcomer repository, yb-a402", "a536 page built", "a528 page built"];
-const OTHER = "OTHERHOST";
+const OTHER = "yb-a83-rlkopdi72-yogbrain.vercel.app";
 async function look(name, host, path) {
   try {
     const r = await fetch("https://" + host + path, { redirect: "manual" });
