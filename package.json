@@ -1,8 +1,12 @@
 {
-  "name": "yb-a495-ci",
+  "name": "yb-a536-ci",
   "version": "1.0.0",
   "private": true,
   "packageManager": "npm@11.6.0",
-  "scripts": { "hello": "node task.js" },
-  "devDependencies": { "turbo": "2.11.7" }
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "turbo": "2.11.7"
+  }
 }
